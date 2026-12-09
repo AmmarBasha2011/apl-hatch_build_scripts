@@ -1,20 +1,20 @@
 {
-  "name": "hatch_build_scripts",
-  "package": "hatch_build_scripts",
-  "version": "1.0.0",
-  "title": "مكتبة hatch_build_scripts — مكتبة hatch_build_scripts للغة APL للغة APL",
-  "description": "مكتبة hatch_build_scripts للغة APL. كلمات عربية للغة APL تلف حزمة hatch_build_scripts.",
-  "entry": "hatch_build_scripts_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hatch_build_scripts"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hatch_build_scripts"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hatch_build_scripts"
+ "name": "hatch_build_scripts",
+ "package": "hatch_build_scripts",
+ "version": "1.0.0",
+ "title": "مكتبة hatch_build_scripts للغة APL",
+ "description": "مكتبة hatch_build_scripts للغة APL. كلمات عربية للغة APL تلف حزمة hatch_build_scripts.",
+ "entry": "hatch_build_scripts_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hatch_build_scripts"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hatch_build_scripts"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hatch_build_scripts"
 }
