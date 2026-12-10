@@ -3,7 +3,7 @@
  "package": "hatch_build_scripts",
  "version": "1.0.0",
  "title": "مكتبة hatch_build_scripts للغة APL",
- "description": "مكتبة hatch_build_scripts للغة APL. كلمات عربية للغة APL تلف حزمة hatch_build_scripts.",
+ "description": "تشغيل سكربتات البناء في hatch بأسماء عربية: التهيئة والإنهاء.",
  "entry": "hatch_build_scripts_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
